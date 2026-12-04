@@ -60,6 +60,8 @@ Folder paths use square brackets around tokens; other text stays literal. Daily 
 
 The same date tokens are available in folder paths for all five note types and in the daily filename format. Weekly folder paths also have the week number. Name tokens follow the selected interface language.
 
+Weekly note folders use the start of the week for their month and season by default. To use the end of the week, change **Weekly note folder month** in the plugin settings. A week spanning two years stays in the year used in its week number, and existing notes are never moved.
+
 <div align="center">
 
 | Token                | Meaning                                     | Note types                             | Example for 1 Azar 1405 |
