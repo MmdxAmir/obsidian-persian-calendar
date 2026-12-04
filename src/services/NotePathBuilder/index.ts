@@ -106,7 +106,7 @@ export default class NotePathBuilder {
 		const startYear = isGregorian ? start.gy : start.jy;
 		const endYear = isGregorian ? end.gy : end.jy;
 
-		// A week spanning two years stays in the year used in its week number.
+		// a week between two years stays in the year it belongs to
 		if (startYear !== endYear) return startYear === year ? start : end;
 
 		return weeklyPathMonth === "end" ? end : start;

@@ -10,6 +10,7 @@ export const DEFAULT_SETTING: TSetting = {
 	monthlyNoteNaming: "jalali",
 	yearlyNoteNaming: "jalali",
 	weekCalculation: "jalali-first-week-start",
+	weeklyPathMonth: "start",
 	askForCreateNote: true,
 	askForDeleteNote: true,
 	openDailyNoteOnStartup: false,
